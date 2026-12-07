@@ -1,0 +1,13 @@
+interface:
+  display_name: Theo 考研备考工作法
+  short_description: 总控＋分科对话＋执行代理的备考分工，含批改、讲义排版与汇报规范
+  default_prompt: 使用 $theo-exam-prep 批改这套卷子，并按规范出订正页和科目汇报。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
